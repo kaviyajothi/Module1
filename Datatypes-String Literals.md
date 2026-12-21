@@ -10,6 +10,18 @@ To write a Python program to read a string from the user and then print it.
 
 ## 🧾 Program
 
+```python
+men_stepped_on_the_moon = input("Enter text: ")
+print(men_stepped_on_the_moon)
+```
+
 ## Output
 
+```text
+Enter text: Python is fun
+Python is fun
+```
+
 ## Result
+
+The input is stored as a string and displayed.
